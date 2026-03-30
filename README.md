@@ -3,11 +3,7 @@
 I built **ApolloFlow** to solve a specific problem: how to manage high-density patient data in real-time without the overhead of a massive SaaS platform. This is a lightweight, "stability-first" medical suite built directly for WordPress.
 
 ## 🚀 Why I Built This
-Most triage systems are slow. I wanted something that felt "live." 
-###THE HEARTBEAT:
-I architected a 5-second AJAX sync (the "Heartbeat") so the dashboard updates automatically. No refreshing, no lag—just live data.
-###THE 12 SLOT GRID:
-I used CSS Grid to build a high-density monitoring interface. It’s designed for situational awareness, using SVG animations (ECG lines) and pulsing red alerts to show exactly which rooms need attention.
+Most triage systems are slow. I wanted something that felt "live." ##THE HEARTBEAT:I architected a 5-second AJAX sync (the "Heartbeat") so the dashboard updates automatically. No refreshing, no lag—just live data.##THE 12 SLOT GRID:I used CSS Grid to build a high-density monitoring interface. It’s designed for situational awareness, using SVG animations (ECG lines) and pulsing red alerts to show exactly which rooms need attention.
 
 ## 🛠️ The "Under the Hood" Stuff
 * **Backend:** PHP & WordPress Options API for state management.
